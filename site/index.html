@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Cloud computing CI/CD demonstration">
+  <title>Cloud Release | CI/CD Demo</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header><a href="./" class="brand">☁ Cloud Release</a><span class="badge" id="health">Checking release…</span></header>
+    <section class="hero">
+      <div class="eyebrow">CLOUD COMPUTING · PROJECT DEMO</div>
+      <h1>From code to cloud.</h1>
+      <p>A release demonstration for GitHub Actions and Vercel. Each build prepares an immutable snapshot with its source revision and environment.</p>
+    </section>
+    <section class="panel">
+      <h2>Current build</h2>
+      <dl>
+        <div><dt>Environment</dt><dd id="environment">Loading…</dd></div>
+        <div><dt>Source revision</dt><dd id="revision">Loading…</dd></div>
+        <div><dt>Built at (UTC)</dt><dd id="built">Loading…</dd></div>
+        <div><dt>App version</dt><dd id="version">Loading…</dd></div>
+      </dl>
+    </section>
+    <section class="panel">
+      <h2>Delivery flow</h2>
+      <ol class="flow">
+        <li><strong>GitHub</strong><span>Push code</span></li>
+        <li><strong>Actions</strong><span>Test and build</span></li>
+        <li><strong>Vercel</strong><span>Verify and deploy</span></li>
+      </ol>
+      <p class="note">This diagram describes the configured workflow, not live job statuses. The release information above is read from the deployed build.</p>
+    </section>
+    <footer>Cloud Release · CI/CD demonstration</footer>
+  </main>
+</body>
+</html>
