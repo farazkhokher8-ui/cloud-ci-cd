@@ -32,7 +32,7 @@
         <li><strong>Actions</strong><span>Test and build</span></li>
         <li><strong>Vercel</strong><span>Verify and deploy</span></li>
       </ol>
-      <p class="note">This diagram describes the configured workflow, not live job statuses. The release information above is read from the deployed build.</p>
+      <p class="note">Each push to main starts <a style="color:#b5d8ff" href="https://github.com/farazkhokher8-ui/cloud-ci-cd/actions">GitHub Actions</a> and Vercel in parallel. Vercel runs the same tests, build and smoke check before publishing.</p>
     </section>
     <footer>Cloud Release · CI/CD demonstration</footer>
   </main>
