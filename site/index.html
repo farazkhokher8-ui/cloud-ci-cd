@@ -1,40 +1,13 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Cloud computing CI/CD demonstration">
-  <title>Cloud Release | CI/CD Demo</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
-</head>
-<body>
-  <main>
-    <header><a href="./" class="brand">☁ Cloud Release</a><span class="badge" id="health">Checking release…</span></header>
-    <section class="hero">
-      <div class="eyebrow">CLOUD COMPUTING · PROJECT DEMO</div>
-      <h1>From code to cloud.</h1>
-      <p>A release demonstration for GitHub Actions and Vercel. Each build prepares an immutable snapshot with its source revision and environment.</p>
-    </section>
-    <section class="panel">
-      <h2>Current build</h2>
-      <dl>
-        <div><dt>Environment</dt><dd id="environment">Loading…</dd></div>
-        <div><dt>Source revision</dt><dd id="revision">Loading…</dd></div>
-        <div><dt>Built at (UTC)</dt><dd id="built">Loading…</dd></div>
-        <div><dt>App version</dt><dd id="version">Loading…</dd></div>
-      </dl>
-    </section>
-    <section class="panel">
-      <h2>Delivery flow</h2>
-      <ol class="flow">
-        <li><strong>GitHub</strong><span>Push code</span></li>
-        <li><strong>Actions</strong><span>Test and build</span></li>
-        <li><strong>Vercel</strong><span>Verify and deploy</span></li>
-      </ol>
-      <p class="note">Each push to main starts <a style="color:#b5d8ff" href="https://github.com/farazkhokher8-ui/cloud-ci-cd/actions">GitHub Actions</a> and Vercel in parallel. Vercel runs the same tests, build and smoke check before publishing.</p>
-    </section>
-    <footer>Cloud Release · CI/CD demonstration</footer>
-  </main>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cloudline • Pipeline</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body><header><nav><strong><i>◈</i> Cloudline</strong><span>/</span> cloud-ci-cd <a href="https://github.com/farazkhokher8-ui/cloud-ci-cd">Repository ↗</a></nav></header>
+<main><div class="top"><h1>Pipeline overview</h1><button id="refresh">↻ &nbsp; Refresh</button></div>
+<p id="sync" role="status">Checking the latest push…</p>
+<section><div class="top"><h2>Release pipeline</h2><code>⑂ main</code></div>
+<div class="flow"><article><small>01 &nbsp; SOURCE</small><h3>GitHub</h3><b id="source">Checking…</b><p id="message"></p></article>
+<div class="fork"></div><div class="branches">
+<article><small>02 &nbsp; CONTINUOUS INTEGRATION</small><h3>GitHub Actions</h3><b id="ci">Checking…</b><p>Unit tests · Build · Smoke test</p><a id="actions" href="https://github.com/farazkhokher8-ui/cloud-ci-cd/actions">View workflow ↗</a></article>
+<article><small>03 &nbsp; CONTINUOUS DEPLOYMENT</small><h3>Vercel</h3><b id="cd">Checking…</b><p id="built"></p><a href="/release.json">View build metadata ↗</a></article></div></div>
+<p>Each push starts both branches. Vercel repeats the checks before publishing.</p></section>
+<section><div class="top"><h2>Recent pushes</h2><a href="https://github.com/farazkhokher8-ui/cloud-ci-cd/actions">All runs ↗</a></div><div id="runs">Loading GitHub Actions…</div></section>
+<footer>Cloud computing project &nbsp; / &nbsp; GitHub + Vercel</footer></main></body></html>

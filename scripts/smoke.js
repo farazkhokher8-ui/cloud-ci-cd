@@ -19,7 +19,7 @@ try {
   for (const path of files.keys()) {
     const res = await fetch(base + path);
     assert.equal(res.status, 200, path + ' must respond with HTTP 200');
-    if (path === '/') assert.match(await res.text(), /From code to cloud/);
+    if (path === '/') assert.match(await res.text(), /id="runs"/);
     else if (path === '/release.json') validateRelease(await res.json());
   }
   console.log('Smoke test passed: page, assets and release metadata served successfully.');
